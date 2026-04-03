@@ -1,0 +1,51 @@
+{
+  "_petunjuk": "Isi semua bagian di bawah sebelum menjalankan bot",
+
+  "bot": {
+    "token": "8575243653:AAEhbL5e4_NIOFstWLePt_79hCbBZCJ_VDY",
+    "nama": "Order Noktel Store",
+    "timeout_bayar_menit": 30,
+    "stok_minimum_notif": 3,
+    "require_approval_stok": true
+  },
+
+  "owner": {
+    "user_ids": [8081689596],
+    "_petunjuk_owner": "Taruh Telegram User ID kamu di sini. Cari via @userinfobot"
+  },
+
+  "wajib_join": [
+    {
+      "id": "@prinsipity",
+      "nama": "Channel Official Owner"
+    }
+  ],
+
+  "hotelmurah": {
+    "_petunjuk": "Login akun hotelmurah.com kamu. Bot akan login otomatis untuk buat QR DANA.",
+    "email":       "efangratis@gmail.com",
+    "password":    "Putra12345",
+    "no_hp_dana":  "087870174886",
+    "_petunjuk_no_hp": "Nomor HP DANA tujuan top up (nomor kamu sendiri). Format: 08xxxx",
+    "expired_menit": 30,
+    "_catatan": "Dana dari user masuk ke DANA kamu. Pastikan nomor HP terdaftar di akun DANA aktif."
+  },
+
+  "banner": {
+    "_petunjuk": "Isi dengan URL gambar publik (JPG/PNG). Bisa upload ke imgbb.com, imgur.com, atau hosting sendiri.",
+    "start":   "https://i.ibb.co.com/xSxFKMVn/fbc65f43-ebbd-411c-a5c0-dc4c5d2ea805.jpg",
+    "saldo":   "https://i.ibb.co.com/xSxFKMVn/fbc65f43-ebbd-411c-a5c0-dc4c5d2ea805.jpg",
+    "topup":   "https://i.ibb.co.com/xSxFKMVn/fbc65f43-ebbd-411c-a5c0-dc4c5d2ea805.jpg",
+    "katalog": "https://i.ibb.co.com/xSxFKMVn/fbc65f43-ebbd-411c-a5c0-dc4c5d2ea805.jpg"
+  },
+
+  "saldo": {
+    "minimal_topup": 10000,
+    "maksimal_topup": 10000000,
+    "nominal_cepat": [10000, 25000, 50000, 100000, 250000, 500000]
+  },
+
+  "database": {
+    "path": "noktel.db"
+  }
+}
